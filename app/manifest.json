@@ -1,0 +1,22 @@
+{
+ "version": "1.0.23",
+ "notes": [
+  "Thêm 4 bài nhạc: Pathway, Sweet Dreams, The Way, Don’t Loose. App tự tải trong lần mở đầu tiên."
+ ],
+ "notes_en": [
+  "4 more music tracks: Pathway, Sweet Dreams, The Way, Don’t Loose. The app downloads them the first time it opens."
+ ],
+ "compat": {
+  "revision": 1,
+  "entity_method": 8,
+  "on_health_changed": 4,
+  "hit_offset": 12,
+  "hit_format": "<hhIB",
+  "window": "WoT Client:App:WorldOfTanks.exe"
+ },
+ "minimum": "1.0.22",
+ "exe": {
+  "size": 23664063,
+  "sha256": "d10660b039021a4af0434a44e2ebad6c6eff128ee286a23d22e522b3dcd626cf"
+ }
+}
