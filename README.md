@@ -1,6 +1,8 @@
 # WoT Clip
 
-**[⬇ Tải bộ cài / Download](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/WoTClip-Setup.exe)** (Windows 10/11, 64-bit)
+**[⬇ Tải bộ cài / Download (.zip)](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/WoTClip-Setup.zip)** (Windows 10/11, 64-bit)
+
+Mở file zip rồi chạy `WoTClip-Setup.exe`. / Open the zip and run `WoTClip-Setup.exe`. [Bản .exe / Plain .exe](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/WoTClip-Setup.exe)
 
 ## Tiếng Việt
 
