@@ -1,12 +1,14 @@
-# WoT Clip
+# ReplayBeat
 
-**[⬇ Tải bộ cài / Download (.zip)](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/WoTClip-Setup.zip)** (Windows 10/11, 64-bit)
+**[⬇ Tải bộ cài / Download (.zip)](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/ReplayBeat-Setup.zip)** (Windows 10/11, 64-bit)
 
-Mở file zip rồi chạy `WoTClip-Setup.exe`. / Open the zip and run `WoTClip-Setup.exe`. [Bản .exe / Plain .exe](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/WoTClip-Setup.exe)
+Mở file zip rồi chạy `ReplayBeat-Setup.exe`. / Open the zip and run `ReplayBeat-Setup.exe`. [Bản .exe / Plain .exe](https://github.com/hungtranusstore-ai/wot-clip-releases/releases/latest/download/ReplayBeat-Setup.exe)
 
 ## Tiếng Việt
 
-WoT Clip tạo clip và reel từ replay World of Tanks: tự quay từng pha kill hoặc gây dmg, ghép lại, thêm nhạc, bảng dmg, thanh HP và kết quả trận.
+ReplayBeat trước đây tên là WoT Clip. Trang chủ: [replaybeat.com](https://replaybeat.com). Đây là công cụ không chính thức, không thuộc và không được Wargaming bảo trợ.
+
+ReplayBeat tạo clip và reel từ replay World of Tanks: tự quay từng pha kill hoặc gây dmg, ghép lại, thêm nhạc, bảng dmg, thanh HP và kết quả trận.
 
 - Cần có: World of Tanks, OBS Studio và FFmpeg. Mục **Thông tin** trong app cho biết máy còn thiếu gì.
 - App tự tìm bản mới và cập nhật khi bạn bấm cài.
@@ -14,7 +16,9 @@ WoT Clip tạo clip và reel từ replay World of Tanks: tự quay từng pha ki
 
 ## English
 
-WoT Clip turns World of Tanks replays into clips and reels: it records every kill or damage moment, joins them, and adds music, a damage list, an HP bar and the battle results.
+ReplayBeat was called WoT Clip before. Home page: [replaybeat.com](https://replaybeat.com). It is an unofficial tool, not affiliated with or endorsed by Wargaming.
+
+ReplayBeat turns World of Tanks replays into clips and reels: it records every kill or damage moment, joins them, and adds music, a damage list, an HP bar and the battle results.
 
 - Needs: World of Tanks, OBS Studio and FFmpeg. The **About** page in the app shows what is missing.
 - The app finds new versions by itself and updates when you press install.
