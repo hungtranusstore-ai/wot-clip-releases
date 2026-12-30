@@ -1,0 +1,22 @@
+{
+ "version": "1.0.47",
+ "notes": [
+  "Bỏ toàn bộ nhạc của Alex-Productions, vì YouTube đã chặn một Short dùng bài LUXURY do bị nhận bản quyền. Nếu bạn đang chọn một bài của tác giả này, app tự chuyển sang bài khác. Trước khi đăng lên YouTube, nên đổi nhạc các clip cũ đang dùng những bài này."
+ ],
+ "notes_en": [
+  "All tracks by Alex-Productions are gone, because YouTube blocked a Short that used LUXURY over a copyright claim. If you had chosen one of them, the app now uses another track. Before posting older clips with these tracks to YouTube, change their music."
+ ],
+ "compat": {
+  "revision": 1,
+  "entity_method": 8,
+  "on_health_changed": 4,
+  "hit_offset": 12,
+  "hit_format": "<hhIB",
+  "window": "WoT Client:App:WorldOfTanks.exe"
+ },
+ "minimum": "1.0.22",
+ "exe": {
+  "size": 26107389,
+  "sha256": "6dbdea9db660bbc3b53ee54cf93a27866cc7c44f7392c6feca4ccbb986b38b88"
+ }
+}
